@@ -19,7 +19,6 @@ build/
 
 # IDE
 .vscode/settings.json
-*.code-workspace
 
 # MIMIC-IV — restricted under PhysioNet DUA, never commit
 data/mimic_iv/*
