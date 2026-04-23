@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+*.egg
+
+# Data science
+.ipynb_checkpoints/
+*.h5
+*.pkl
+*.joblib
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/settings.json
+*.code-workspace
+
+# MIMIC-IV — restricted under PhysioNet DUA, never commit
+data/mimic_iv/*
+!data/mimic_iv/.gitignore

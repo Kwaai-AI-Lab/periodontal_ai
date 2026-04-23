@@ -1,0 +1,4 @@
+# MIMIC-IV data is restricted under PhysioNet Data Use Agreement.
+# Do NOT commit any files in this directory.
+*
+!.gitignore
